@@ -105,7 +105,7 @@ Movie discovery platform and streaming guide across regional and international c
 
 ### Open Source
 
-- **[hmislk/hmis](https://github.com/hmislk/hmis)** — Hospital Management System: EMR, channelling, billing, and pharmacy modules (55 merged PRs, 5 active PRs)
+- **[hmislk/hmis](https://github.com/hmislk/hmis)** — Hospital Management System: EMR, channelling, billing, and pharmacy modules (55 merged PRs, 9 active PRs)
 - **[withastro/astro](https://github.com/withastro/astro)** — Island components, hydration, CSS scoping, and routing (3 merged PRs)
 - **[prisma/orm](https://github.com/prisma/orm)** — Client engine runtime and telemetry optimizations (2 merged PRs)
 - **[sveltejs/kit](https://github.com/sveltejs/kit)** — SvelteKit core framework, binary forms, and link preloads (1 merged PR, 2 active PRs)
