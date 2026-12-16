@@ -18,18 +18,18 @@
 <tr>
 <td valign="top" width="58%">
 
-### 🧑‍💻 &nbsp;About Me
+### About Me
 
-I'm a full-stack engineer who builds web applications and contributes to developer tools and open source projects.
+Full-stack engineer building production web applications, backend APIs, and open-source developer tooling.
 
-- **Stack:** TypeScript, React, Next.js, Node.js, Python, PostgreSQL, and Tailwind CSS.
-- **Focus:** Building reliable applications, type-safe APIs, and clean user interfaces.
-- **Open Source:** Contributing bug fixes and improvements to projects like Next.js, Astro, Prisma, and SvelteKit.
+- **Stack:** TypeScript, React, Next.js, Node.js, Python, Java, PostgreSQL, and Tailwind CSS.
+- **Focus:** Reliable web backends, type-safe APIs, and responsive user interfaces.
+- **Open Source:** Bug fixes and regression tests for HMIS (`hmislk/hmis`), Astro, Prisma, SvelteKit, and Cal.diy.
 
 </td>
 <td valign="top" width="42%">
 
-### ⚡ &nbsp;Tech Stack
+### Tech Stack
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,tailwind,astro,python,fastapi,nestjs,java,postgres,redis,prisma,docker,git&perline=5&theme=dark" width="300" />
@@ -42,13 +42,13 @@ I'm a full-stack engineer who builds web applications and contributes to develop
 
 <br/>
 
-### 🚀 &nbsp;Featured Projects
+### Featured Projects
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-#### 💼 [Workforce OS](https://github.com/praveen-kumary/workforce-os)
+#### [Workforce OS](https://github.com/praveen-kumary/workforce-os)
 HR, employee management, and payroll platform built with Next.js, TypeScript, and Prisma.
 
 `TypeScript` · `Next.js` · `Prisma` · `PostgreSQL`
@@ -56,7 +56,7 @@ HR, employee management, and payroll platform built with Next.js, TypeScript, an
 </td>
 <td valign="top" width="50%">
 
-#### 🏍️ [MotoTribe](https://github.com/praveen-kumary/mototribe)
+#### [MotoTribe](https://github.com/praveen-kumary/mototribe)
 Motorcycle community and marketplace app with gear listings, rider groups, and events.
 
 `TypeScript` · `Next.js` · `NestJS` · `PostgreSQL`
@@ -66,7 +66,7 @@ Motorcycle community and marketplace app with gear listings, rider groups, and e
 <tr>
 <td valign="top" width="50%">
 
-#### ⚡ [TradeFlow](https://github.com/praveen-kumary/tradeflow-automation-platform)
+#### [TradeFlow](https://github.com/praveen-kumary/tradeflow-automation-platform)
 Automated trading platform with order streaming, worker queues, and real-time dashboard.
 
 `Python` · `FastAPI` · `TimescaleDB` · `Redis`
@@ -74,7 +74,7 @@ Automated trading platform with order streaming, worker queues, and real-time da
 </td>
 <td valign="top" width="50%">
 
-#### 🤖 [JobsFlow](https://github.com/praveen-kumary/jobsflow-ai-aggregator)
+#### [JobsFlow](https://github.com/praveen-kumary/jobsflow-ai-aggregator)
 Job board aggregator and search platform with deduplication and search filtering.
 
 `TypeScript` · `Next.js` · `Turborepo` · `PostgreSQL`
@@ -84,7 +84,7 @@ Job board aggregator and search platform with deduplication and search filtering
 <tr>
 <td valign="top" width="50%">
 
-#### 📈 [ProfitMax](https://github.com/praveen-kumary/profitmax-algo-trading)
+#### [ProfitMax](https://github.com/praveen-kumary/profitmax-algo-trading)
 Algorithmic trading and backtesting system for NSE stocks with rule-based strategies.
 
 `Python` · `FastAPI` · `Pandas` · `NumPy`
@@ -92,7 +92,7 @@ Algorithmic trading and backtesting system for NSE stocks with rule-based strate
 </td>
 <td valign="top" width="50%">
 
-#### 🎬 [CineDhoom](https://github.com/praveen-kumary/cinedhoom)
+#### [CineDhoom](https://github.com/praveen-kumary/cinedhoom)
 Movie discovery platform and streaming guide across regional and international cinema.
 
 `Next.js` · `TypeScript` · `Tailwind CSS` · `TMDB API`
@@ -103,16 +103,13 @@ Movie discovery platform and streaming guide across regional and international c
 
 <br/>
 
-### 🌍 &nbsp;Open Source
+### Open Source
 
-I contribute bug fixes, edge-case handling, and improvements across various open-source projects:
-
-- **[hmislk/hmis](https://github.com/hmislk/hmis)** — Hospital Management System: EMR, channelling, and pharmacy modules (51 merged PRs, 9 active PRs)
+- **[hmislk/hmis](https://github.com/hmislk/hmis)** — Hospital Management System: EMR, channelling, billing, and pharmacy modules (55 merged PRs, 5 active PRs)
 - **[withastro/astro](https://github.com/withastro/astro)** — Island components, hydration, CSS scoping, and routing (3 merged PRs)
+- **[prisma/orm](https://github.com/prisma/orm)** — Client engine runtime and telemetry optimizations (2 merged PRs)
 - **[sveltejs/kit](https://github.com/sveltejs/kit)** — SvelteKit core framework, binary forms, and link preloads (1 merged PR, 2 active PRs)
-- **[calcom/cal.diy](https://github.com/calcom/cal.diy)** — Scheduling UI, timezone handling, and accessibility (1 merged PR, 2 active PRs)
-- **[vercel/next.js](https://github.com/vercel/next.js)** — Next.js ESLint plugin, static params conflict detection, and standalone runtime (3 active PRs)
-- **[prisma/orm](https://github.com/prisma/orm)** — Driver adapters, query serialization, and schema tooling (2 merged PRs)
+- **[calcom/cal.diy](https://github.com/calcom/cal.diy)** — Scheduling UI and i18n cleanup (1 merged PR)
 
 <br/>
 
