@@ -110,6 +110,9 @@ Movie discovery platform and streaming guide across regional and international c
 - **[prisma/orm](https://github.com/prisma/orm)** — Client engine runtime and telemetry optimizations (2 merged PRs)
 - **[sveltejs/kit](https://github.com/sveltejs/kit)** — SvelteKit core framework, binary forms, and link preloads (1 merged PR, 3 active PRs)
 - **[calcom/cal.diy](https://github.com/calcom/cal.diy)** — Scheduling UI and i18n cleanup (1 merged PR)
+- **[jestjs/jest](https://github.com/jestjs/jest)** — Asymmetric matcher custom-name propagation in `expect` and `jest-snapshot` (1 active PR)
+- **[markedjs/marked](https://github.com/markedjs/marked)** — Linear-time emphasis/strikethrough parsing and iterative inline nesting (1 active PR)
+- **[stretchr/testify](https://github.com/stretchr/testify)** — Type-safe map mismatch failure formatting in `assert` (1 active PR)
 
 <br/>
 
