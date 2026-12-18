@@ -113,6 +113,7 @@ Movie discovery platform and streaming guide across regional and international c
 - **[jestjs/jest](https://github.com/jestjs/jest)** — Asymmetric matcher custom-name propagation in `expect` and `jest-snapshot` (1 active PR)
 - **[markedjs/marked](https://github.com/markedjs/marked)** — Linear-time emphasis/strikethrough parsing and iterative inline nesting (1 active PR)
 - **[stretchr/testify](https://github.com/stretchr/testify)** — Type-safe map mismatch failure formatting in `assert` (1 active PR)
+- **[tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)** — Skipping opaque plugin callbacks during speculative candidate canonicalization (1 active PR)
 
 <br/>
 
